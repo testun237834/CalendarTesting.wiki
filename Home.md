@@ -1,1 +1,5 @@
-Welcome to the CalendarTeting wiki!
+Добро пожаловать на проект тестирования в рамках обучения . Для проверки работы можно перейти по следующим ссылкам:
+* [[Тест план|0.-Test-Plan]]
+* [[Тест кейсы|1.-Test-Cases]]
+* [[Отчёт о тестировании|2.-Testing-Report]]
+* [Найденные дефекты](https://github.com/testun237834/CalendarTeting/issues)
